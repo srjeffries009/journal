@@ -1,0 +1,6 @@
+{
+  "name": "The Elements of You — Aether to Root",
+  "description": "An interactive, mobile-friendly self-discovery journal and spiritual growth sanctuary by Aether to Root.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
